@@ -165,7 +165,8 @@ const BARS=[
 {id:"bar-ccd",label:"FitCrunch Cookie Dough",cal:210,prot:16,detail:"210 cal · 16 g protein",note:"FitCrunch Chocolate Chip Cookie Dough bar"},
 {id:"bar-cpb",label:"FitCrunch Chocolate Peanut Butter",cal:190,prot:16,detail:"190 cal · 16 g protein",note:"FitCrunch Chocolate Peanut Butter bar"}];
 const EGG={id:"eggs",label:"Hard-boiled eggs",cal:78,prot:6,detail:"78 cal · 6 g protein",note:"1 hard-boiled egg"};
-const QUICK=SUPS.concat(BARS,[EGG]);
+const MUFFIN={id:"muffin",label:"Egg muffins",cal:200,prot:22,detail:"200 cal · 22 g protein",note:"1 beef egg muffin"};
+const QUICK=SUPS.concat(BARS,[EGG,MUFFIN]);
 function isQuickMeal(m,s){return m.supp===s.id||String(m.id||"").indexOf("supp-"+s.id+"-")===0}
 function quickMeals(ms,s){return (ms||[]).filter(m=>isQuickMeal(m,s))}
 function eggN(m){return +m.eggs||Math.max(1,Math.round((+m.cal||EGG.cal)/EGG.cal))}
